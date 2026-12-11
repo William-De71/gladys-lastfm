@@ -5,6 +5,12 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 follow [Semantic Versioning](https://semver.org/). This file is generated at
 each release from the Conventional Commits: do not edit it by hand.
 
+## [1.2.2] - 2026-12-11
+
+### Fixed
+
+- make the manifest inside the image readable by Gladys ([33d52da](https://github.com/William-De71/gladys-lastfm/commit/33d52daa3c8800a19bc6b22103649449d8ab89d5))
+
 ## [1.2.1] - 2026-11-21
 
 ### Fixed
@@ -39,6 +45,7 @@ each release from the Conventional Commits: do not edit it by hand.
 
 * Last.fm listening devices, music scene triggers and dashboard widgets ([4be2e7a](https://github.com/William-De71/gladys-lastfm/commit/4be2e7a4b5af79da115392d922579d3e46f31a35))
 
+[1.2.2]: https://github.com/William-De71/gladys-lastfm/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/William-De71/gladys-lastfm/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/William-De71/gladys-lastfm/compare/v1.1.1...v1.2.0
 [1.1.1]: https://github.com/William-De71/gladys-lastfm/compare/v1.1.0...v1.1.1
